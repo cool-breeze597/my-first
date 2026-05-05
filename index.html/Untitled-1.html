@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个HTML页面</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 头部区域 */
+        header {
+            background-color: #007acc;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* 主内容区域 */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: #007acc;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* 按钮样式 */
+        .btn {
+            display: inline-block;
+            background-color: #007acc;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #005f9e;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>👋 欢迎来到我的HTML页面</h1>
+        <p>这是用VS Code写的第一个网页示例</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>📌 页面介绍</h2>
+            <p>这是一个包含 HTML、CSS 和基础交互的单页面示例，适合新手入门练习。</p>
+            <p>你可以修改里面的文字、颜色、样式，看看网页会发生什么变化~</p>
+            <button class="btn" onclick="showMessage()">点我试试</button>
+        </div>
+
+        <div class="card">
+            <h2>💡 新手小贴士</h2>
+            <ul>
+                <li>把文件保存为 <code>index.html</code></li>
+                <li>在VS Code里安装 <strong>Live Server</strong> 插件，右键文件选择「Open with Live Server」就能实时预览了</li>
+                <li>修改代码后保存，浏览器会自动刷新看到效果</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 我的第一个HTML页面 | 用VS Code编写
+    </footer>
+
+    <script>
+        // 简单的交互效果
+        function showMessage() {
+            alert('🎉 你成功触发了JS交互！继续加油学习吧~');
+        }
+    </script>
+</body>
+</html>
